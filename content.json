@@ -3615,31 +3615,47 @@
         "es": "Sal y productos minerales"
       },
       "desc": {
-        "en": "Food-grade and industrial salt enquiries, plus selected mineral products subject to technical and commercial review.",
-        "ar": "استفسارات عن الملح الغذائي والصناعي، ومنتجات معدنية مختارة تخضع للمراجعة الفنية والتجارية.",
-        "fr": "Demandes de sel alimentaire et industriel, ainsi que de produits minéraux sélectionnés, après examen technique et commercial.",
-        "es": "Consultas de sal alimentaria e industrial, además de productos minerales seleccionados, sujetas a revisión técnica y comercial."
+        "en": "Food-grade and industrial salt, salt tablets, animal feed mineral salt and lick blocks, deicing salt, and selected mineral products—available in bulk, bags, or custom export packaging subject to technical and commercial review.",
+        "ar": "ملح غذائي وصناعي، أقراص ملح، ملح أعلاف معدني وقوالب لعق للحيوانات، ملح إذابة الجليد، ومنتجات معدنية مختارة—متوفرة سائبة أو في أكياس أو بتعبئة تصديرية مخصصة وفق المراجعة الفنية والتجارية.",
+        "fr": "Sel alimentaire et industriel, pastilles de sel, sel minéral et blocs à lécher pour alimentation animale, sel de déneigement et produits minéraux sélectionnés—en vrac, en sacs ou en emballage export sur mesure, sous réserve d'examen technique et commercial.",
+        "es": "Sal alimentaria e industrial, pastillas de sal, sal mineral y bloques para alimentación animal, sal para deshielo y productos minerales seleccionados—a granel, en sacos o en envases de exportación a medida, sujetos a revisión técnica y comercial."
       },
       "tags": {
         "en": [
-          "Fine salt",
-          "Coarse salt",
-          "Bulk / bags"
+          "food grade salt",
+          "industrial salt",
+          "salt tablets",
+          "animal feed salt blocks",
+          "mineral feed salt",
+          "deicing salt",
+          "mineral products"
         ],
         "ar": [
-          "ملح ناعم",
-          "ملح خشن",
-          "سائب / أكياس"
+          "ملح غذائي",
+          "ملح صناعي",
+          "أقراص ملح",
+          "قوالب ملح للأعلاف",
+          "ملح معدني للحيوانات",
+          "ملح إذابة الجليد",
+          "منتجات معدنية"
         ],
         "fr": [
-          "Sel fin",
-          "Gros sel",
-          "Vrac / sacs"
+          "sel alimentaire",
+          "sel industriel",
+          "pastilles de sel",
+          "blocs de sel animal",
+          "sel minéral aliment bétail",
+          "sel de déneigement",
+          "produits minéraux"
         ],
         "es": [
-          "Sal fina",
-          "Sal gruesa",
-          "Granel / sacos"
+          "sal alimentaria",
+          "sal industrial",
+          "pastillas de sal",
+          "bloques de sal animal",
+          "sal mineral forrajera",
+          "sal para deshielo",
+          "productos minerales"
         ]
       },
       "media": [],
@@ -3652,21 +3668,228 @@
         },
         "availability": "yes",
         "avail_note": {
-          "en": "",
-          "ar": "",
-          "fr": "",
-          "es": ""
+          "en": "Year-round supply (subject to technical & commercial review)",
+          "ar": "متوفر على مدار العام (حسب المراجعة الفنية والتجارية)",
+          "fr": "Disponible toute l'année (sous réserve d'examen technique et commercial)",
+          "es": "Disponible todo el año (sujeto a revisión técnica y comercial)"
         },
         "long": {
-          "en": "",
-          "ar": "",
-          "fr": "",
-          "es": ""
+          "en": "Food-Grade Salt\n\nRefined fine table salt, refined coarse table salt, and refined extra-coarse / oversized salt for food manufacturing, seasoning, bakery, processed meats, cheese/brining, snacks, and canned foods.\n\nIndustrial-Grade Salt\n\nRefined fine industrial salt: Used in chemical processing, food manufacturing, detergents and soaps, textiles and dyeing, leather tanning, oil & gas drilling fluids, and paper/pulp production.\n\nRefined coarse industrial salt: Used for seasoning/curing, food processing, hide curing, ice/cooling systems, and industrial batching.\n\nSalt Tablets\n\nCompressed salt tablets for water treatment, water softeners, swimming pool sanitation, and industrial boiler/steam systems.\n\nAnimal Feed Mineral Salt\n\nBlended sodium chloride fortified with essential trace minerals and compounds such as copper, sulfates, iron, magnesium, manganese, and selenium to support livestock nutrition.\n\nAnimal Feed Salt Blocks\n\nStandard white sodium chloride blocks: 4 kg and 5 kg blocks per piece.\n\nMineral salt blocks: Sodium chloride blocks enriched with essential minerals and vitamins for livestock.\n\nDeicing Salt\n\nRaw rock/solar salt and washed raw salt for winter road deicing and snow/ice control.",
+          "ar": "ملح غذائي\n\nملح مائدة ناعم مكرر، ملح مائدة خشن مكرر، وملح مائدة فائق الخشونة لتصنيع الأغذية، التتبيل، المخبوزات، اللحوم المصنعة، الأجبان والتمليح، المقرمشات، والأغذية المعلبة.\n\nملح صناعي\n\nملح صناعي ناعم مكرر: يُستخدم في الصناعات الكيميائية، تصنيع الأغذية، المنظفات والصابون، النسيج والصباغة، دباغة الجلود، سوائل حفر الآبار، وصناعة الورق.\n\nملح صناعي خشن مكرر: يُستخدم للتتبيل والتمليح، التصنيع الغذائي، حفظ الجلود، أنظمة التبريد، والخلطات الصناعية.\n\nأقراص الملح\n\nأقراص ملح مضغوطة لمعالجة المياه، أجهزة تنقية وعسر المياه، تعقيم حمامات السباحة، وأنظمة الغلايات في المصانع.\n\nملح الأعلاف المعدني\n\nخليط كلوريد الصوديوم المدعم بالعناصر والمركبات المعدنية مثل النحاس، الكبريتات، الحديد، المغنيسيوم، المنغنيز، والسيلينيوم لدعم تغذية الماشية.\n\nقوالب ملح الأعلاف\n\nقوالب كلوريد الصوديوم القياسية (لون أبيض): وزن 4 كجم و5 كجم للقالب.\n\nقوالب الملح المعدنية: كلوريد الصوديوم الممزوج بالمعادن والفيتامينات للثروة الحيوانية.\n\nملح إذابة الجليد\n\nملح خام وملح خام مغسول لإذابة الجليد والثلوج على الطرق.",
+          "fr": "Sel Alimentaire\n\nSel fin raffiné de table, gros sel raffiné de table et sel extra-gros / calibré pour l'industrie agroalimentaire, l'assaisonnement, la boulangerie, la charcuterie, la fromagerie/saumurage, les snacks et les conserves.\n\nSel Industriel\n\nSel industriel fin raffiné : Utilisé en chimie industrielle, fabrication alimentaire, détergents et savons, textile et teinture, tannerie, fluides de forage et papeterie.\n\nSel industriel gros calibré : utilisé pour l'assaisonnement/salage, la transformation alimentaire, la conservation des peaux, le refroidissement et les procédés industriels.\n\nPastilles de Sel\n\nPastilles de sel comprimées pour le traitement de l'eau, l'adoucissement de l'eau, le traitement des piscines et les chaudières industrielles.\n\nSel Minéral pour Alimentation Animale\n\nChlorure de sodium enrichi en oligo-éléments et composés minéraux tels que le cuivre, les sulfates, le fer, le magnésium, le manganèse et le sélénium.\n\nBlocs de Sel pour Alimentation Animale\n\nBlocs standards blancs de chlorure de sodium : 4 kg et 5 kg par bloc.\n\nBlocs de sel minéral : chlorure de sodium enrichi en minéraux et vitamines pour le bétail.\n\nSel de déneigement\n\nSel brut et sel brut lavé pour le déneigement et le déglaçage routier.",
+          "es": "Sal Alimentaria\n\nSal fina refinada de mesa, sal gruesa refinada de mesa y sal extra gruesa/calibrada para fabricación de alimentos, sazonado, panadería, cárnicos, quesería/salmuera, snacks y conservas.\n\nSal Industrial\n\nSal industrial fina refinada: utilizada en procesos químicos, fabricación de alimentos, detergentes y jabones, textiles y tintorería, curtiembres, fluidos de perforación y papel.\n\nSal industrial gruesa calibrada: utilizada para sazonado/curado, procesamiento de alimentos, conservación de pieles, sistemas de enfriamiento y mezclas industriales.\n\nPastillas de Sal\n\nPastillas de sal comprimidas para tratamiento de agua, suavizadores de agua, piscinas y calderas industriales.\n\nSal Mineral para Alimentación Animal\n\nCloruro de sodio enriquecido con minerales y compuestos como cobre, sulfatos, hierro, magnesio, manganeso y selenio para nutrición animal.\n\nBloques de Sal para Alimentación Animal\n\nBloques estándar blancos de cloruro de sodio: 4 kg y 5 kg por bloque.\n\nBloques de sal mineral: cloruro de sodio mezclado con minerales y vitaminas para el ganado.\n\nSal para Deshielo\n\nSal cruda y sal cruda lavada para deshielo y control de nieve/hielo en carreteras."
         },
-        "apps": [],
-        "specs": [],
-        "packaging": [],
-        "docs": [],
+        "apps": [
+          {
+            "text": {
+              "en": "Food Manufacturing & Seasoning: Food manufacturing, seasoning, bakery, dairy/cheese brining, meat processing, and table use",
+              "ar": "التصنيع الغذائي والتتبيل: التصنيع الغذائي، التتبيل، المخابز، تمليح الأجبان والألبان، تصنيع اللحوم، والاستخدام الغذائي المباشر",
+              "fr": "Industrie Agroalimentaire et Assaisonnement : Industrie agroalimentaire, assaisonnement, boulangerie, saumurage laitier/fromager, transformation des viandes et usage alimentaire",
+              "es": "Fabricación de Alimentos y Sazonado: Fabricación de alimentos, sazonado, panadería, salmuera láctea/quesera, procesamiento cárnico y uso alimentario"
+            }
+          },
+          {
+            "text": {
+              "en": "Chemical & Industrial Processing: Chemical processing, chlor-alkali, detergents and soaps, textiles and dyeing, leather tanning, pulp and paper, and oil & gas drilling fluids",
+              "ar": "الصناعات الكيميائية والمعالجة الصناعية: الصناعات الكيميائية، الكلور والقلويات، المنظفات والصابون، النسيج والصباغة، دباغة الجلود، الورق، وسوائل حفر النفط والغاز",
+              "fr": "Industrie Chimique et Transformation Industrielle : Industrie chimique, chlore-alcali, détergents et savons, textile et teinture, tannerie, pâte à papier et fluides de forage pétrolier",
+              "es": "Procesos Químicos e Industriales: Procesos químicos, cloro-álcali, detergentes y jabones, textiles y tintorería, curtiembres, pulpa y papel, y fluidos de perforación"
+            }
+          },
+          {
+            "text": {
+              "en": "Water Treatment, Pools & Boiler Systems: Water treatment, water softeners, swimming pool sanitation, and industrial boiler/steam systems",
+              "ar": "معالجة المياه وحمامات السباحة والغلايات: معالجة المياه، أجهزة تنقية وعسر المياه، تعقيم حمامات السباحة، وأنظمة الغلايات والبخار الصناعية",
+              "fr": "Traitement de l'Eau, Piscines et Chaudières : Traitement de l'eau, adoucisseurs d'eau, assainissement des piscines et systèmes de chaudières industrielles",
+              "es": "Tratamiento de Agua, Piscinas y Calderas: Tratamiento de agua, suavizadores de agua, saneamiento de piscinas y sistemas de calderas industriales"
+            }
+          },
+          {
+            "text": {
+              "en": "Animal Feed & Livestock Nutrition: Livestock nutrition, animal feed mineral supplementation, and salt lick blocks",
+              "ar": "تغذية الماشية والأعلاف الحيوانية: تغذية الماشية والثروة الحيوانية، المكملات المعدنية للأعلاف، وقوالب الملح للحيوانات",
+              "fr": "Alimentation Animale et Nutrition du Bétail : Nutrition animale, supplémentation minérale pour le bétail et blocs de sel à lécher",
+              "es": "Alimentación Animal y Nutrición Ganadera: Nutrición ganadera, suplementación mineral para alimentación animal y bloques de sal para lamer"
+            }
+          },
+          {
+            "text": {
+              "en": "Road Deicing & Snow Control: Winter road deicing, highway maintenance, and snow/ice control",
+              "ar": "إذابة الجليد ومكافحة الثلوج على الطرق: إذابة الجليد على الطرق، صيانة الطرق السريعة، ومكافحة الثلوج والجليد شتاءً",
+              "fr": "Déneigement et Déglaçage Routier : Déneigement et déglaçage routier, entretien hivernal des routes et contrôle de la glace",
+              "es": "Deshielo de Carreteras y Control de Nieve: Deshielo de carreteras, mantenimiento vial invernal y control de nieve y hielo"
+            }
+          }
+        ],
+        "specs": [
+          {
+            "label": {
+              "en": "Product Grades & Types",
+              "ar": "الدرجات والأنواع المتوفرة",
+              "fr": "Qualités et Types de Produits",
+              "es": "Calidades y Tipos de Producto"
+            },
+            "value": {
+              "en": "Food-grade, Industrial-grade, Salt tablets, Animal feed mineral salt & blocks, Deicing salt",
+              "ar": "ملح غذائي، ملح صناعي، أقراص ملح، ملح وقوالب أعلاف معدنية، ملح إذابة الجليد",
+              "fr": "Sel alimentaire, sel industriel, pastilles de sel, sel et blocs minéraux pour bétail, sel de déneigement",
+              "es": "Sal alimentaria, sal industrial, pastillas de sal, sal y bloques minerales para ganado, sal de deshielo"
+            }
+          },
+          {
+            "label": {
+              "en": "Grain Sizes & Forms",
+              "ar": "الأحجام والأشكال المتاحة",
+              "fr": "Granulométries et Formes",
+              "es": "Granulometrías y Formatos"
+            },
+            "value": {
+              "en": "Refined fine, refined coarse, extra-coarse / oversized, compressed tablets, raw & washed raw crystals",
+              "ar": "ناعم مكرر، خشن مكرر، فائق الخشونة، أقراص مضغوطة، بلورات خام وخام مغسول",
+              "fr": "Fin raffiné, gros raffiné, extra-gros, pastilles comprimées, cristaux bruts et bruts lavés",
+              "es": "Fina refinada, gruesa refinada, extra gruesa, pastillas comprimidas, cristales crudos y lavados"
+            }
+          },
+          {
+            "label": {
+              "en": "Salt Block Weights",
+              "ar": "أوزان قوالب الملح",
+              "fr": "Poids des Blocs de Sel",
+              "es": "Peso de los Bloques de Sal"
+            },
+            "value": {
+              "en": "4 kg and 5 kg per block (standard white & mineral-vitamin enriched)",
+              "ar": "4 كجم و5 كجم للقالب (أبيض قياسي ومدعم بالمعادن والفيتامينات)",
+              "fr": "4 kg et 5 kg par bloc (blanc standard et enrichi en minéraux/vitamines)",
+              "es": "4 kg y 5 kg por bloque (blanco estándar y enriquecido con minerales y vitaminas)"
+            }
+          },
+          {
+            "label": {
+              "en": "Mineral Additives (Feed Grade)",
+              "ar": "الإضافات المعدنية (للأعلاف)",
+              "fr": "Additifs Minéraux (Alimentation Animale)",
+              "es": "Aditivos Minerales (Uso Ganadero)"
+            },
+            "value": {
+              "en": "Copper, sulfates, iron, magnesium, manganese, selenium, and vitamins",
+              "ar": "النحاس، الكبريتات، الحديد، المغنيسيوم، المنغنيز، السيلينيوم، والفيتامينات",
+              "fr": "Cuivre, sulfates, fer, magnésium, manganèse, sélénium et vitamines",
+              "es": "Cobre, sulfatos, hierro, magnesio, manganeso, selenio y vitaminas"
+            }
+          },
+          {
+            "label": {
+              "en": "Processing & Finish",
+              "ar": "المعالجة والتجهيز",
+              "fr": "Traitement et Finition",
+              "es": "Procesamiento y Acabado"
+            },
+            "value": {
+              "en": "Refined, washed, raw, or mechanically compressed (subject to grade)",
+              "ar": "مكرر، مغسول، خام، أو مضغوط ميكانيكياً (حسب الدرجة)",
+              "fr": "Raffiné, lavé, brut ou comprimé mécaniquement (selon la qualité)",
+              "es": "Refinado, lavado, crudo o comprimido mecánicamente (según calidad)"
+            }
+          },
+          {
+            "label": {
+              "en": "Quality Documentation",
+              "ar": "مستندات الجودة والشهادات",
+              "fr": "Documentation Qualité",
+              "es": "Documentación de Calidad"
+            },
+            "value": {
+              "en": "Technical Data Sheet (TDS) and Certificate of Analysis (COA) available upon request",
+              "ar": "نشرة البيانات الفنية (TDS) وشهادة التحليل (COA) متوفرة عند الطلب",
+              "fr": "Fiche technique (TDS) et certificat d'analyse (COA) disponibles sur demande",
+              "es": "Ficha técnica (TDS) y certificado de análisis (COA) disponibles bajo solicitud"
+            }
+          }
+        ],
+        "packaging": [
+          {
+            "label": {
+              "en": "Standard Bags (PP / PE)",
+              "ar": " أكياس قياسية (PP / PE)",
+              "fr": "Sacs Standards (PP / PE)",
+              "es": "Sacos Estándar (PP / PE)"
+            },
+            "value": {
+              "en": "10 kg, 25 kg, and 50 kg woven polypropylene (PP) or polyethylene (PE) bags",
+              "ar": "أكياس بولي بروبلين منسوجة (PP) أو بولي إيثيلين (PE) بأوزان 10 كجم، 25 كجم، و50 كجم",
+              "fr": "Sacs en polypropylène tissé (PP) ou polyéthylène (PE) de 10 kg, 25 kg et 50 kg",
+              "es": "Sacos de polipropileno tejido (PP) o polietileno (PE) de 10 kg, 25 kg y 50 kg"
+            }
+          },
+          {
+            "label": {
+              "en": "Retail / Small Packs",
+              "ar": "عبوات تجزئة صغيرة",
+              "fr": "Sachets / Conditionnement Détail",
+              "es": "Envases Minoristas / Pequeños"
+            },
+            "value": {
+              "en": "250 g, 400 g, 500 g, and 1 kg pouches packed in master cartons or shrink-wrapped bundles",
+              "ar": "عبوات 250 جم، 400 جم، 500 جم، 700 جم، و1 كجم معبأة في كراتين رئيسية أو حزم مغلفة بالشرنك",
+              "fr": "Sachets de 250 g, 400g, 500 g et 1 kg conditionnés en cartons maîtres ou fardeaux sous film rétractable",
+              "es": "Bolsas de 250 g, 400 g, 500 g y 1 kg empacadas en cajas máster o paquetes termoencogibles"
+            }
+          },
+          {
+            "label": {
+              "en": "Jumbo Bags (FIBC)",
+              "ar": "أكياس جامبو (FIBC)",
+              "fr": "Big Bags (FIBC)",
+              "es": "Maxi Sacos / Big Bags (FIBC)"
+            },
+            "value": {
+              "en": "1,000 kg – 1,250 kg heavy-duty woven PP bulk bags with lifting loops (with or without inner PE liner)",
+              "ar": "أكياس سائبة منسوجة شديدة التحمل سعة 1,000 – 1,250 كجم مزودة بعروات رفع (مع أو بدون بطانة داخلية)",
+              "fr": "Grands sacs en PP tissé haute résistance de 1 000 à 1 250 kg avec sangles de levage (avec ou sans doublure PE)",
+              "es": "Sacos industriales de PP tejido de alta resistencia de 1.000 a 1.250 kg con asas de izaje (con o sin revestimiento interior)"
+            }
+          },
+          {
+            "label": {
+              "en": "Salt Lick Blocks",
+              "ar": "قوالب لعق الملح",
+              "fr": "Blocs de Sel à Lécher",
+              "es": "Bloques de Sal para Lamer"
+            },
+            "value": {
+              "en": "4 kg and 5 kg individually shrink-wrapped blocks packed in master cartons or palletized",
+              "ar": "قوالب وزن 4 كجم و5 كجم مغلفة فردياً بالشرنك ومعبأة في كراتين أو على طبليات",
+              "fr": "Blocs de 4 kg et 5 kg emballés individuellement sous film rétractable en cartons ou sur palettes",
+              "es": "Bloques de 4 kg y 5 kg envueltos individualmente en film retráctil, en cajas o paletizados"
+            }
+          },
+          {
+            "label": {
+              "en": "Pallet & Container Load",
+              "ar": "الطبليات وحمولة الحاوية",
+              "fr": "Palettisation et Chargement Conteneur",
+              "es": "Paletización y Carga de Contenedor"
+            },
+            "value": {
+              "en": "Stretch-wrapped export pallets or loose-loaded in 20ft / 40ft containers, plus bulk vessel shipments",
+              "ar": "طبليات تصدير مغلفة بالاسترتش أو تحميل مباشر في حاويات 20 / 40 قدم، بالإضافة إلى الشحن السائب بالسفن",
+              "fr": "Palettes export filmées ou chargement en vrac en conteneurs 20 / 40 pieds, ainsi qu'en navires vraquiers",
+              "es": "Pallets de exportación envueltos en film estirable o carga suelta en contenedores de 20 / 40 pies, y envíos a granel"
+            }
+          }
+        ],
+        "docs": [
+          {
+            "label": {
+              "en": "",
+              "ar": "",
+              "fr": "",
+              "es": ""
+            },
+            "src": ""
+          }
+        ],
         "extra": []
       },
       "seo": {
@@ -5031,12 +5254,12 @@
       "hidden": false
     }
   ],
-  "assetv": "mwmk1dcf",
+  "assetv": "mx0uamub",
   "seo": {
     "verify_google": "D_AwI93Nf2lZOsFNOIKXQOoQf9oDzs42DjfwtkCrnWs",
     "verify_bing": "FFAA42B0FC6DF7CEA3069891B3E15B1F",
     "indexnow_key": "0818dacffef04f5189649871e710f7f8",
-    "site_updated": "2026-11-18",
+    "site_updated": "2026-11-28",
     "home": {
       "title": {
         "en": "Egyptian Food & Agricultural Products Exporter | ALEXIA",
