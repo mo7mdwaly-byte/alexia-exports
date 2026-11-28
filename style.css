@@ -564,14 +564,14 @@ dialog.lightbox img{display:block;max-width:96vw;max-height:92vh;margin:auto;bor
 .cp a:not(.btn):not(.cp-card){text-decoration:underline;text-underline-offset:.15em}
 
 /* extra sections */
-.catstrip{overflow:hidden;background:var(--paper);border-block:1px solid var(--line);padding-block:.9rem}
+.catstrip{position:relative;z-index:3;overflow:hidden;padding-inline:1rem;background:var(--paper);border-block:1px solid var(--line);padding-block:.9rem}
 .catstrip-track{display:flex;gap:2.2rem;width:max-content;animation:catstrip 45s linear infinite}
 .catstrip:hover .catstrip-track,.catstrip:focus-within .catstrip-track{animation-play-state:paused}
 .catstrip-i{display:flex;align-items:center;gap:.6rem;color:var(--navy);text-decoration:none;font-weight:700;white-space:nowrap}
 .catstrip-i .ico{display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--tint);color:var(--leaf-deep)}
 .catstrip-i .ico svg{width:1.4rem;height:1.4rem}
 @keyframes catstrip{to{transform:translateX(-50%)}}
-html[dir=rtl] .catstrip-track{animation-name:catstrip-rtl}@keyframes catcatstrip-rtl{to{transform:translateX(50%)}}
+html[dir=rtl] .catstrip-track{animation-name:catstrip-rtl}@keyframes catstrip-rtl{to{transform:translateX(50%)}}
 .sec-more{margin:2rem 0 0}
 .sc-tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
 .sc-tab{border:1px solid var(--line);background:var(--paper);color:var(--navy);border-radius:999px;padding:.55rem 1.1rem;font:inherit;font-weight:700;cursor:pointer}
@@ -612,3 +612,6 @@ html[dir=rtl] .catstrip-track{animation-name:catstrip-rtl}@keyframes catcatstrip
 /* keep the category strip readable: trust cards no longer overlap it */
 .catstrip + .wrap > .trust{margin-top:1.6rem}
 .catstrip-track{gap:3rem}
+
+.catstrip + .wrap .trust{margin-top:1.6rem}
+.catstrip + .wrap{padding-top:.4rem}
